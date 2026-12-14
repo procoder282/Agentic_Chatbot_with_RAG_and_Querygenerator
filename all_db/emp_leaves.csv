@@ -1,0 +1,5 @@
+leave_name,leave_type,leave_days,date_from,date_to
+Sick Leave,Casual,2,2023-01-01,2023-01-02
+Paid Leave,Annual,5,2023-02-01,2023-02-05
+Unpaid Leave,Unpaid,3,2023-03-01,2023-03-03
+Holiday Leave,Holiday,1,2023-04-01,2023-04-01
